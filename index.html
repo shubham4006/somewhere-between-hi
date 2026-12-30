@@ -1,6 +1,34 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#211b31"><title>Somewhere Between Hi &amp; 2027</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="diary.css"><link rel="stylesheet" href="extras.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#211b31"><title>Somewhere Between Hi &amp; 2027</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="diary.css"><link rel="stylesheet" href="extras.css"><link rel="stylesheet" href="postcard.css"></head>
 <body>
+<section id="postcard-gate" class="postcard-gate" aria-labelledby="postcard-title">
+  <div class="postcard-stars" aria-hidden="true">✧ <span>✦</span> ✧ <span>✧</span> ✦</div>
+  <div class="postcard-inner">
+    <p class="postcard-to">FOR JOOSH · FROM SHUBH</p>
+    <h1 id="postcard-title">A little something<br><em>before 2027.</em></h1>
+    <div class="postcard-envelope" id="postcard-envelope">
+      <div class="postcard-back"></div>
+      <div class="postcard-letter" id="postcard-letter" hidden>
+        <p>Hey Joo, 🙄</p>
+        <p>Before this year ends, I thought we could look back at a few little things we made without even realising it.</p>
+        <p>Ready for a little rewind?</p>
+        <p class="postcard-sign">— Shubh 🌻</p>
+      </div>
+      <div class="postcard-pocket"></div><div class="postcard-flap"></div>
+      <button class="postcard-seal" id="postcard-open" aria-label="Open the sunflower seal and play Saathiya">🌻</button>
+    </div>
+    <p id="postcard-hint" class="postcard-hint">Tap the sunflower to open your letter.</p>
+    <div id="postcard-controls" hidden>
+      <button id="postcard-song-toggle" class="postcard-secondary" aria-pressed="false">♫ Play song</button>
+      <p class="postcard-song-label">Saathiya · Title Track</p>
+      <button id="postcard-enter" class="postcard-primary">Open our little scrapbook</button>
+    </div>
+    <button id="postcard-skip" class="postcard-skip">Skip to diary</button>
+    <p class="postcard-privacy">Anonymous page-open counting only. <a id="postcard-optout" href="?count=off">Open without counting</a>.</p>
+  </div>
+  <audio id="postcard-song" preload="none" src="postcard-song.mp3"></audio>
+</section>
+
 <header><a class="wordmark" href="#hello">✳ <span>For Joosh</span></a><div class="book-progress" id="book-progress" aria-live="polite"></div><button id="music" class="sound" aria-pressed="false">♫ <span>Play music</span></button></header>
 <audio id="track" loop preload="none" src="soundtrack.mp3"></audio>
 <audio id="crackers" preload="auto" src="celebration.mp3"></audio><main id="diary">
@@ -24,4 +52,4 @@
 <section class="section final" id="letter"><div class="letter"><div class="kicker">BEFORE 2027</div><h2>Joosh,</h2><p>Honestly, when I said “Hey Joo” back in November, I had no idea hum itni baatein karenge. 😂</p><p>I liked looking back at all the random conversations, the write-ups, the sunsets, your 🙄 and of course the blueberry cheesecake obsession.</p><p>Thank you for being a part of my 2026. There are still so many little things about you I’d like to know, slowly.</p><p>2027 ka koi fixed plan nahi hai. Just more random baatein, good food, maybe a sunset or two, and let's see how things unfold.</p><p>Happy New Year Joosh! 👊🏻🌻</p><div class="signature">— Shubh</div></div></section>
 <section class="section quizpage" id="quiz"><div class="kicker">THE LITTLE KEY TO 2027</div><h2>How well do you<br><em>know Shubh?</em></h2><p class="lead">Three little questions, straight from this diary. No pressure — hints are always available. 🌻</p><div class="quiz-card"><div class="quiz-progress" id="quiz-progress"></div><div id="quiz-question"></div><div id="quiz-options" class="quiz-options"></div><p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p><button class="secondary" id="hint">A little hint, please</button><button class="primary" id="quiz-next" hidden>Next question</button><button class="primary" id="unlock" hidden>Unlock 2027 ✳</button></div></section>
 <section class="section celebrations" id="newyear"><canvas id="fireworks" aria-hidden="true"></canvas><div class="celebrate-content"><div class="kicker">THE NEXT PAGE IS OURS TO DISCOVER</div><div class="year" id="year" aria-label="2026 becomes 2027"><span>202</span><span class="digit-shell"><span id="old-digit">6</span><span id="new-digit">7</span></span></div><h2 class="new-year-title">Happy New Year,<br><em>Joosh!</em></h2><div class="countdown-box" id="newyear-countdown"><p id="countdown-label" aria-live="polite">A little countdown to 2027</p><div class="countdown-digits" role="timer" aria-label="Time remaining until New Year in India"><div><strong id="cd-days">--</strong><span>Days</span></div><div><strong id="cd-hours">--</strong><span>Hours</span></div><div><strong id="cd-mins">--</strong><span>Minutes</span></div><div><strong id="cd-secs">--</strong><span>Seconds</span></div></div><small>1 January 2027 · 12:00 AM IST</small></div><p class="lead">May 2027 bring you the happiest little moments, more beautiful sunsets, more reasons to smile and all the blueberry cheesecake you could wish for.</p><p class="aside">And whatever the year unfolds, let's discover it one little chapter at a time. 🌻</p><button class="primary" id="celebrate-again">Celebrate again ✨</button><button class="secondary" id="celebration-mute" aria-pressed="false">Mute celebration sound</button><button class="secondary" id="replay">Read from the beginning</button><p class="subtle">— Shubh</p><button class="secret-stamp finale-stamp" data-secret="If you’ve made it this far, thank you for taking the time to experience this little thing I made. And no, I haven’t prepared a questionnaire to collect your feedback. 🙄😂 Happy 2027, Joosh. 🌻" aria-label="Open one last sunflower note" aria-expanded="false">🌻</button><p class="secret-message finale-message" hidden aria-live="polite"></p><div class="hydration-finale"><div class="sip-animation" aria-hidden="true"><span class="sip-sparkle sip-one">✧</span><span class="sip-sparkle sip-two">✦</span><div class="sip-glass"><div class="sip-straw"></div><div class="sip-vessel"><div class="sip-water"><span class="sip-bubble"></span><span class="sip-bubble second"></span></div><div class="sip-face"><span class="sip-eye"></span><span class="sip-smile"></span><span class="sip-eye"></span></div></div></div><span class="sip-drop">💧</span></div><p>Keep sipping water Joosh 💧</p></div></div></section>
-</main><nav id="diary-nav" aria-label="Diary pages" hidden><button id="prev-page" class="page-button">Previous page</button><div class="nav-middle"><div id="page-label"></div><div id="page-dots" class="page-dots"></div><div id="page-tease"></div></div><button id="next-page" class="page-button next">Turn page</button></nav><script src="app.js"></script><script src="diary.js"></script><script src="extras.js"></script><script src="visits.js"></script></body></html>
+</main><nav id="diary-nav" aria-label="Diary pages" hidden><button id="prev-page" class="page-button">Previous page</button><div class="nav-middle"><div id="page-label"></div><div id="page-dots" class="page-dots"></div><div id="page-tease"></div></div><button id="next-page" class="page-button next">Turn page</button></nav><script src="app.js"></script><script src="diary.js"></script><script src="extras.js"></script><script src="postcard.js"></script><script src="visits.js"></script></body></html>
